@@ -1,9 +1,44 @@
 [
   {
     "date": "2026-12-25",
-    "name": "测试支持者",
-    "message": "模拟赞赏测试，云端同步成功！",
-    "amount": 66,
+    "name": "林屿",
+    "message": "桌面灵动岛的切屏接力太丝滑了，请作者喝杯好咖啡！",
+    "amount": 18,
+    "currency": "¥"
+  },
+  {
+    "date": "2026-12-22",
+    "name": "AlexChen",
+    "message": "Sidebar folders + browser zoom saved my daily workflow. Keep it up!",
+    "amount": 12,
+    "currency": "¥"
+  },
+  {
+    "date": "2026-12-18",
+    "name": "阿默",
+    "message": "抹茶宣纸主题配合动态壁纸真的很好看，强烈支持持续迭代",
+    "amount": 9.9,
+    "currency": "¥"
+  },
+  {
+    "date": "2026-12-05",
+    "name": "Kira",
+    "message": "随手记自动指定对话太实用了，再也不会串上下文了",
+    "amount": 20,
+    "currency": "¥"
+  },
+  {
+    "date": "2026-11-12",
+    "name": "清风徐来",
+    "message": "苹果日历局域网自动同步很稳，小小支持一下",
+    "amount": 16,
+    "currency": "¥"
+  },
+  {
+    "date": "2026-09-20",
+    "name": "Momo",
+    "message": "独立开发不易，加油更新！",
+    "amount": 10,
     "currency": "¥"
   }
 ]
